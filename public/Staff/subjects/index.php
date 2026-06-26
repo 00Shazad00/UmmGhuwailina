@@ -1,0 +1,62 @@
+<?php require_once('../../../private/initialize.php'); 
+require_login();
+?>
+
+<?php
+
+    $subject_set = find_all_subjects();
+
+
+?>
+
+
+<?php $page_title = 'subjects'; ?>
+<?php include(SHARED_PATH .'/staff_header.php'); ?>
+
+    <div id='content'>
+      <div class="subjects listing">
+        <h1>Subjects</h1>
+
+        <div class="actions">
+          <a class="action" href="<?php echo url_for('staff/subjects/new.php');?>">Create New Subject</a>
+        </div>
+
+        <table class="list">
+          <tr>
+            <th>ID</th>
+            <th>Position</th>
+            <th>Visible</th>
+            <th>Name</th>
+            <th>Pages</th>
+            <th>&nbsp;</th>
+            <th>&nbsp;</th>
+            <th>&nbsp;</th>
+          </tr>
+<!--- Using while loop which is a test condition, mysqlo_fetch_assoc has built in incremental pointer which makes the job easier 
+      it moves on to the next row after fetching data and then the results are echoed -->
+          <?php while($subject = mysqli_fetch_assoc($subject_set)) { ?>
+            <?php $page_count = count_pages_by_subject_id($subject['id']); ?>
+            <tr>
+              <td><?php echo $subject['id']; ?></td>
+              <td><?php echo $subject['position']; ?></td>
+              <td><?php echo $subject['visible'] == 1 ? 'true' : 'false'; ?></td>
+              <td><?php echo $subject['menu_name']; ?></td>
+              <td><?php echo $page_count; ?> </td>
+              <td><a class="action" href="<?php echo
+              url_for('/staff/subjects/show.php?id=' . $subject['id']); ?>">View</a></td>
+              <td><a class="action" href="<?php echo
+              url_for('/staff/subjects/edit.php?id=' . $subject['id']); ?>">Edit</a></td>
+              <td><a class="action" href="<?php echo
+              url_for('/staff/subjects/delete.php?id=' . $subject['id']); ?>">Delete</a></td>
+            </tr>
+          <?php } ?>
+        </table>
+
+        <?php
+      //Freeing the result set when done using it
+        mysqli_free_result($subject_set);
+        ?>
+      </div>
+    </div>
+
+<?php include(SHARED_PATH .'/staff_footer.php'); ?>

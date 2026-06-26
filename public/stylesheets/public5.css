@@ -1,0 +1,212 @@
+/* Site Colors:
+  #e03e52 - pink
+  #c8ced2 - grey
+  #f07b27 - orange
+  #786758 - brown
+*/
+
+html {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  width: 1100px;
+  height: 125%;
+  margin: auto !important;
+  border: 0;
+  font-family: 'Currys Sans', sans-serif !important;
+  font-size: 13px;
+  line-height: 15px;
+  background-image: url(../images/page_assets/y-so-serious-white.png) !important;
+
+}
+
+header {
+  height: 140px;
+  width: 1100px;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+  background: #232323;
+  color: #FFFFFF;
+}
+
+header h1 {
+  padding: 1em;
+  margin: 0;
+}
+
+#main {
+  width: 1100px;
+  height: 100%;
+  min-height: 1400px;
+  margin: 0;
+  padding: 0;
+  background: #c8ced2;
+}
+
+footer {
+
+  color: #FFFFFF;
+}
+
+
+/* Navigation */
+
+navigation {
+  float: left;
+  width: 200px;
+  height: 100%;
+  background: #232323;
+}
+
+navigation a {
+  color: #FFFFFF;
+  text-decoration: none;
+}
+
+navigation a:hover {
+  color: #EEC000;
+  text-decoration: none;
+}
+
+a {
+  color: #EEC000;
+  text-decoration: none
+}
+
+a:hover {
+  text-decoration: underline
+}
+
+ul.subjects {
+  margin-top: 20px;
+  margin-left: 20px;
+  padding: 0;
+  list-style: none;
+}
+
+ul.subjects > li {
+  margin-bottom: 1em;
+}
+
+ul.pages {
+  margin-left: 15px;
+  padding: 0;
+  list-style: none;
+  font-weight: normal;
+}
+
+.selected > a {
+  color: #EEC000;
+  font-style: normal;
+}
+
+navigation li {
+  font-size: 18px;
+  line-height: 1.5em;
+}
+
+/* Page Content */
+
+#hero-image {
+  float: left;
+  margin-bottom: 40px;
+  padding: 0;
+  height: 383px;
+  width: 900px;
+}
+
+#page {
+  float: right;
+  width: 900px;
+  height: 100%;
+  padding-left: 0;
+  vertical-align: top;
+  background: #ffffff;
+}
+
+#page h1 {
+  font-size: 36px;
+  color: #000000;
+  line-height: normal;
+}
+
+#page h2 {
+  font-size: 26px;
+  color: #000000;
+  line-height: normal;
+}
+
+#page p {
+  font-family: "Gill Sans", "Gill Sans MT", "Myriad Pro", "DejaVu Sans Condensed", Helvetica, Arial, "sans-serif";
+  font-size: 12px;
+  color: #000000;
+  padding: 0px;
+  line-height: normal;
+}
+
+#page h3 {
+  font-size: 14px;
+  color: #e03e52;
+}
+
+#content {
+  /* margin-top: 0px;
+  margin-left: 10px;
+  margin-right: 10px; */
+  padding:40px; 
+}
+
+#content p {
+  font-size: 20px;
+  line-height: normal;
+}
+
+#content li {
+  padding: 5px;
+  font-size: 19px;
+}
+
+#disclaimer {
+  margin-left: 10px;
+  font-size: 14px;
+  line-height: normal;
+  clear: both;
+  padding: 1em;
+}
+
+/* Service blocks on homepage */
+
+#service-blocks {
+  margin-top: 50px;
+}
+
+#service-blocks .service {
+  float: left;
+  width: 250px;
+  margin-right: 16px;
+}
+
+/* Learn More links */
+
+a.learnmore {
+  color: #EEC000;
+  font-size: 14px;
+  font-weight: bold;
+  text-decoration: none
+}
+
+a.learnmore:hover {
+  text-decoration: underline
+}
+
+.fling-minislide {width:350px; height:300px; overflow:hidden; position:relative; }
+.fling-minislide img{ position:absolute; animation:fling-minislide 20s infinite; opacity:0; width: 100%; height: auto;}
+
+@keyframes fling-minislide {25%{opacity:1;} 40%{opacity:0;}}
+.fling-minislide img:nth-child(4){animation-delay:0s;}
+.fling-minislide img:nth-child(3){animation-delay:5s;}
+.fling-minislide img:nth-child(2){animation-delay:10s;}
+.fling-minislide img:nth-child(1){animation-delay:15s;}
